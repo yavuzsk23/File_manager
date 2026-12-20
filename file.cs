@@ -18,7 +18,7 @@ class Program
         form.Controls.Add(files);
 
         Button button = new Button();
-        button.Text = "Open folder.";
+        button.Text = "Open Folder.";
         button.Dock = DockStyle.Top;
         form.Controls.Add(button);
 
