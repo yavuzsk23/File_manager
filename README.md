@@ -1,5 +1,5 @@
 
-# English
+# English.
 ## Folder File Viewer
 
 A lightweight C# Windows Forms application that allows users to select a folder and instantly list all files inside it.
