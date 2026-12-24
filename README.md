@@ -8,7 +8,7 @@ A lightweight C# Windows Forms application that allows users to select a folder 
 
 
 
-# Deutsch
+# Deutsch.
 ## Ordner-Dateibetrachter
 
 Eine schlanke C# Windows Forms-Anwendung, mit der Benutzer einen Ordner auswählen und alle darin enthaltenen Dateien sofort auflisten können.
